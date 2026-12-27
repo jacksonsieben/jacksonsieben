@@ -18,6 +18,19 @@
 
 Java Developer
 
+## Things I've built
+
+| | |
+|---|---|
+| [**rahvo**](https://github.com/jacksonsieben/rahvo) | Self-hosted personal finance built around traceability. Live at [rahvo.app](https://rahvo.app) |
+| [**daqui**](https://github.com/jacksonsieben/daqui) | Where can I get to from here? Public transport lines and car/bike isochrones around any point in Lisbon. [daqui.jacksonsieben.com](https://daqui.jacksonsieben.com) |
+| [**vuoro**](https://github.com/jacksonsieben/vuoro) | A digital KVM: your monitors follow your keyboard, switching inputs over DDC/CI when your USB switch moves |
+| [**preview-infra**](https://github.com/jacksonsieben/preview-infra) | Vercel-style PR previews on your own machine with Coolify + Cloudflare Tunnel |
+| [**ai-usagebar**](https://github.com/jacksonsieben/ai-usagebar) | Waybar widget for Claude, Codex, GLM and OpenRouter quotas ([COSMIC applet](https://github.com/jacksonsieben/cosmic-applet-ai-usage) too) |
+| DDC panels | Monitor input/brightness from the panel on [Omarchy](https://github.com/jacksonsieben/omarchy-ddc-panel), [GNOME](https://github.com/jacksonsieben/gnome-ddc-panel) and [COSMIC](https://github.com/jacksonsieben/cosmic-ddc-applet) |
+| [**auto-clicker-tui**](https://github.com/jacksonsieben/auto-clicker-tui) | Cross-platform auto clicker that runs in your terminal |
+
+
 ## About
    Mastering Software Engineer at Polytechnic Institute of Setúbal - IPS. Passionate at Back-End Development. Additionally with experience in Image Processing in Python. Always trying to learning new tecnologies to increase performance. 23 years old.
 
