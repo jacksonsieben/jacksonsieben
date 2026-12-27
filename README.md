@@ -26,7 +26,7 @@ Java Developer
 | [**daqui**](https://github.com/jacksonsieben/daqui) | Where can I get to from here? Public transport lines and car/bike isochrones around any point in Lisbon. [daqui.jacksonsieben.com](https://daqui.jacksonsieben.com) |
 | [**vuoro**](https://github.com/jacksonsieben/vuoro) | A digital KVM: your monitors follow your keyboard, switching inputs over DDC/CI when your USB switch moves |
 | [**preview-infra**](https://github.com/jacksonsieben/preview-infra) | Vercel-style PR previews on your own machine with Coolify + Cloudflare Tunnel |
-| [**ai-usagebar**](https://github.com/jacksonsieben/ai-usagebar) | Waybar widget for Claude, Codex, GLM and OpenRouter quotas ([COSMIC applet](https://github.com/jacksonsieben/cosmic-applet-ai-usage) too) |
+| [**cosmic-applet-ai-usage**](https://github.com/jacksonsieben/cosmic-applet-ai-usage) | COSMIC panel applet for Claude, Codex and other AI plan quotas, on top of [ai-usagebar](https://github.com/akitaonrails/ai-usagebar) |
 | DDC panels | Monitor input/brightness from the panel on [Omarchy](https://github.com/jacksonsieben/omarchy-ddc-panel), [GNOME](https://github.com/jacksonsieben/gnome-ddc-panel) and [COSMIC](https://github.com/jacksonsieben/cosmic-ddc-applet) |
 | [**auto-clicker-tui**](https://github.com/jacksonsieben/auto-clicker-tui) | Cross-platform auto clicker that runs in your terminal |
 
